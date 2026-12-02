@@ -87,11 +87,18 @@ header {
 }
 
 #logo {
+    width: 160px;
     height: 160px;
     top: -0.5em;
     left: 1em;
     position: absolute;
+    display: block;
+    background-image: url("img/logo-base160.png");
     filter: drop-shadow(5px 5px 4px black);
+}
+
+#logo:hover {
+    background-image: url("img/logo160.png");
 }
 
 @media (prefers-reduced-motion: no-preference) {
